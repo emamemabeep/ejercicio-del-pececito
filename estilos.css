@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Lora", serif;
+    color: white;
+}
+
+#portada h1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.3em;
+    margin-bottom: 0.2em;
+}
+
+#portada h2{
+    font-size: 1em;
+    font-weight: 100;
+    margin-bottom: 3em;
+}
+
+#portada{
+    background-image: url(img/fishy.jpg);
+    min-height: 100vh;
+    background-size: cover; /* intenta cubrir todo el espacio */
+    background-position: center; /* bottom 20% */
+    text-align: center;
+}
+
+#textos a{
+    background-color: white;
+    color: blue;
+    padding: 0.7em 1em;
+    border-radius: 1.5em;
+    display: inline-block;
+    margin: 0.2em;
+}
+
+#portada #textos a:hover{
+    color: white;
+    background-color: blue;
+    transition: 0.4s;
+}
+
+header{
+    padding: 1em;
+    min-height: 15vh;
+}
+
+#logo{
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    font-size: 1.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.3em;
+    display: inline-block; 
+
+}
+
+nav a{
+    color: white;
+    margin: 0.7em;
+    padding: 0.5em;
+}
+
+#textos{
+    min-height: 85vh;
+    align-content: center; 
+    padding: 1em; 
+}
+
+#info{
+    background-color: #3f51b5;
+    min-height: 100vh;
+    align-content: center;
+}
+
+#info a{
+    color: white;
+    background-color: blue;
+    border-radius: 1em;
+    padding: 0.5em 0.7em;
+    display: inline-block;
+}
+
+#info h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 3.3em;
+    text-align: center;
+}
+
+
+/* TABLET */
+
+@media all and (min-width:768px){
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center; 
+    }
+
+    #logo{
+        margin: 0; /* porque en mobile le puse margin bottom, entonces para no tenerlo en tablet */
+        margin-left: 0.5em;
+    }
+
+    #textos{
+        font-size: 1.3em;
+    }
+
+    #textos a{
+        font-size: 0.9em;
+    }
+}
+
+/* DESKTOP */
+
+@media all and (min-width:1200px){
+    #portada h1{
+        font-size: 3.5em;
+    }
+
+    #portada h2{
+        font-size: 1.4em;
+    }
+
+    #textos a{
+        font-size: 1.1em;
+    }
+}
